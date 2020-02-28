@@ -2,7 +2,7 @@
 
 Your privacy is important to us. It is Alicend's policy to respect your privacy regarding any information we may collect from you through our app, Arithmetic.
 
-We don’t share any personally identifying information publicly or with third-parties, becouse our application does not collect any personally identifying information.
+We don’t share any personally identifying information publicly or with third-parties, because our application does not collect any personally identifying information.
 
 The application has built-in ads AdMob by Google, which can collect personal information, but we are not responsible for this.
 
